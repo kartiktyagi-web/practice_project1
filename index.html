@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="user.js" defer></script>
+</head>
+<body class="bg-slate-100 min-h-screen p-8 flex flex-col items-center">
+
+  <h1 class="text-4xl font-extrabold text-slate-800 mb-1 text-center">
+    Your Bank Accounts
+  </h1>
+<div class="w-full max-w-6xl flex flex-col lg:flex-row-reverse gap-8 px-4 mt-6">
+  
+  <div class="w-full lg:w-64 bg-white p-6 rounded-xl shadow-md border border-slate-200 h-fit lg:sticky lg:top-6">
+    <h2 class="text-xl font-bold text-slate-800 mb-4">Filters</h2>
+    
+    <div class="mb-6">
+      <label class="block text-sm font-semibold text-slate-600 mb-2">Age Group</label>
+      <div class="space-y-2">
+        <label class="flex items-center text-sm text-slate-700 cursor-pointer">
+          <input type="checkbox" class="rounded text-indigo-600 focus:ring-indigo-500 mr-2"> Under 30
+        </label>
+        <label class="flex items-center text-sm text-slate-700 cursor-pointer">
+          <input type="checkbox" class="rounded text-indigo-600 focus:ring-indigo-500 mr-2"> 30 and Above
+        </label>
+      </div>
+    </div>
+
+    <div>
+      <label class="block text-sm font-semibold text-slate-600 mb-2">Sort By</label>
+      <select class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:outline-none focus:border-indigo-500">
+        <option>Name (A-Z)</option>
+        <option>Age (Low to High)</option>
+        <option>Age (High to Low)</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="accounts-container" class="grid grid-cols-1 md:grid-cols-2 gap-6 flex-1">
+    </div>
+
+</div>
+  <input 
+    type="text" 
+    id="username" 
+    placeholder="Search..." 
+    class="w-full max-w-xs px-4 py-2 border border-black bg-orange-100 rounded-lg mb-10 focus:outline-none focus:ring-2 focus:ring-orange-400"
+  >
+
+  <div id="accounts-container" class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
+
+  </div>
+
+ 
+
+  <p id="output-simple"></p>
+   <!-- <input type="radio" id="username" class="absolute top-0 right-8 "> -->
+
+</body>
+</html>
